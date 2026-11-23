@@ -6,43 +6,10 @@
 
 ---
 
-## 📅 Nota 4 — Lunes 2026-11-23
+## ✅ Nota 4 — Lunes 2026-11-23 — Publicada
 
-```ts
-{
-  slug: 'cuantos-puntales-por-m2-de-losa',
-  title: '¿Cómo calcular cuántos puntales necesito por m² de losa?',
-  description:
-    'Fórmula práctica 2026 para calcular la cantidad de puntales metálicos por m² de losa según espesor, altura y tipo de concreto. Ejemplos reales de obras en CDMX y Querétaro.',
-  date: '2026-11-23',
-  image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.01 PM.jpeg',
-  metaTitle: 'Cómo calcular puntales por m² de losa 2026 | DFAC Puntales',
-  metaDescription: 'Fórmula simple para calcular puntales por m² de losa. Ejemplos de 10, 12 y 15 cm de espesor. Guía DFAC para obras en CDMX, Edomex y Querétaro.',
-  content: `
-    <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
-      <strong>En corto:</strong> Como regla rápida, se coloca <strong>1 puntal cada 0.9 a 1.2 m²</strong> para losas residenciales de 10–12 cm. La fórmula exacta es <code>N = (Peso total losa × F.S.) / Carga admisible puntal</code>, donde el factor de seguridad recomendado por DFAC es 1.5.
-    </p>
-    <h2 class="text-2xl font-bold mt-8 mb-4">Fórmula paso a paso</h2>
-    <ol class="list-decimal pl-6 mb-4 space-y-2">
-      <li>Calcula el <strong>peso total de la losa por m²</strong>: espesor (m) × 2,400 kg/m³ de concreto + carga viva de obra (150 kg/m² por default).</li>
-      <li>Multiplica por el <strong>área total de la losa</strong>.</li>
-      <li>Aplica un <strong>factor de seguridad de 1.5</strong>.</li>
-      <li>Divide entre la <strong>carga admisible del puntal a tu altura real</strong> (ver tabla DFAC).</li>
-    </ol>
-    <h2 class="text-2xl font-bold mt-8 mb-4">Ejemplos reales</h2>
-    <ul class="list-disc pl-6 mb-4 space-y-2">
-      <li>Losa residencial de 100 m² × 10 cm de espesor → <strong>80 puntales italianos estándar</strong>.</li>
-      <li>Losa comercial de 200 m² × 15 cm → <strong>180 puntales españoles B40</strong>.</li>
-      <li>Losa nave industrial 500 m² × 20 cm → <strong>500 puntales españoles B50 reforzados</strong>.</li>
-    </ul>
-    <p class="mb-4">Envíanos los planos o medidas y te hacemos el cálculo exacto por WhatsApp sin costo.</p>
-    <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
-      <p class="font-bold text-lg mb-2">¿Necesitas apoyo con el cálculo de tu obra?</p>
-      <a href="\${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Pedir cálculo gratis por WhatsApp</a>
-    </div>
-  `,
-},
-```
+Slug: `cuantos-puntales-por-m2-de-losa`
+Publicada el 2026-11-23 en https://puntales.com.mx/blog/cuantos-puntales-por-m2-de-losa
 
 ---
 

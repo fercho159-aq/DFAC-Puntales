@@ -439,6 +439,129 @@ export const blogPosts: BlogPost[] = [
       </div>
     `,
   },
+  {
+    slug: 'cuantos-puntales-por-m2-de-losa',
+    title: '¿Cómo calcular cuántos puntales necesito por m² de losa? (Fórmula 2026)',
+    description:
+      'Fórmula práctica 2026 para calcular la cantidad de puntales metálicos por m² de losa según espesor, altura y tipo de concreto. Ejemplos reales de obras en CDMX, Edomex y Querétaro.',
+    date: '2026-11-23',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.01 PM.jpeg',
+    metaTitle: 'Cómo calcular puntales por m² de losa 2026 | DFAC Puntales',
+    metaDescription:
+      'Fórmula simple para calcular puntales por m² de losa. Ejemplos de 10, 12, 15 y 20 cm de espesor. Guía DFAC para obras en CDMX, Edomex y Querétaro.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> Como regla rápida, se coloca <strong>1 puntal cada 0.9 a 1.2 m²</strong> para losas residenciales de 10–12 cm. La fórmula exacta es <code>N = (Peso total losa × F.S.) / Carga admisible puntal</code>, donde el <strong>factor de seguridad recomendado por DFAC es 1.5</strong> y la carga admisible debe tomarse a la <em>altura real</em> a la que trabajará el puntal, no a su altura máxima.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Por qué el cálculo exacto importa?</h2>
+      <p class="mb-4">
+        En obra es común escuchar frases como <em>"con uno cada metro va sobrado"</em>. El problema es que un error del 20 % en la densidad de puntales puede significar <strong>un colapso parcial de la losa</strong> en el peor caso, o <strong>cientos de puntales rentados de más</strong> que encarecen el proyecto sin aportar seguridad. En obras residenciales en colonias como Del Valle, Narvarte, Portales (Benito Juárez) o Lindavista (Gustavo A. Madero) el ahorro por calcular correctamente llega al <strong>15–20 % del costo de apuntalamiento</strong>. En obras industriales en El Marqués, Corregidora o San Juan del Río (Querétaro), ese porcentaje se traduce en decenas de miles de pesos.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Fórmula paso a paso</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Calcula el <strong>peso propio de la losa por m²</strong>: espesor (m) × 2,400 kg/m³ de concreto armado.</li>
+        <li>Suma la <strong>carga viva de obra</strong>: 150 kg/m² por default (personal, carretillas, cimbra, concreto fresco en descarga).</li>
+        <li>Multiplica por el <strong>área total de la losa</strong> en m² para obtener el peso total (kg).</li>
+        <li>Aplica un <strong>factor de seguridad de 1.5</strong>.</li>
+        <li>Divide entre la <strong>carga admisible del puntal a tu altura real</strong> (ver tabla DFAC abajo).</li>
+        <li>Ajusta a una <strong>distribución regular</strong> (malla cuadrada o rectangular) para facilitar montaje.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Tabla de carga por m² según espesor de losa</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Espesor losa</th>
+              <th class="p-3 text-left">Peso propio</th>
+              <th class="p-3 text-left">+ Carga viva (150 kg/m²)</th>
+              <th class="p-3 text-left">Carga total × F.S. 1.5</th>
+              <th class="p-3 text-left">Tipo de obra típica</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">10 cm</td><td class="p-3">240 kg/m²</td><td class="p-3">390 kg/m²</td><td class="p-3">585 kg/m²</td><td class="p-3">Vivienda, remodelación</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">12 cm</td><td class="p-3">288 kg/m²</td><td class="p-3">438 kg/m²</td><td class="p-3">657 kg/m²</td><td class="p-3">Residencial medio</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">15 cm</td><td class="p-3">360 kg/m²</td><td class="p-3">510 kg/m²</td><td class="p-3">765 kg/m²</td><td class="p-3">Comercial, edificios 3–5 niveles</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">20 cm</td><td class="p-3">480 kg/m²</td><td class="p-3">630 kg/m²</td><td class="p-3">945 kg/m²</td><td class="p-3">Naves industriales, estacionamientos</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">25 cm</td><td class="p-3">600 kg/m²</td><td class="p-3">750 kg/m²</td><td class="p-3">1,125 kg/m²</td><td class="p-3">Puentes, losas de transferencia</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Carga admisible real del puntal según altura</h2>
+      <p class="mb-4">La capacidad del puntal <em>cae con la altura</em> por pandeo. Usa estos valores aproximados para el cálculo:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Altura real</th>
+              <th class="p-3 text-left">Italiano estándar</th>
+              <th class="p-3 text-left">Español B40</th>
+              <th class="p-3 text-left">Español B50 reforzado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">2.00 m</td><td class="p-3">2,500 kg</td><td class="p-3">3,000 kg</td><td class="p-3">3,500 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.50 m</td><td class="p-3">2,200 kg</td><td class="p-3">2,800 kg</td><td class="p-3">3,300 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3.00 m</td><td class="p-3">1,800 kg</td><td class="p-3">2,400 kg</td><td class="p-3">3,000 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">3.50 m</td><td class="p-3">1,500 kg</td><td class="p-3">2,000 kg</td><td class="p-3">2,600 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">4.00 m</td><td class="p-3">—</td><td class="p-3">1,700 kg</td><td class="p-3">2,200 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">5.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,500 kg</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">Valores conforme a referencia UNE-EN 1065 y catálogos DFAC. Verifica siempre la ficha técnica del lote específico.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Ejemplos reales de obras DFAC</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Casa habitación 100 m² × 10 cm, altura 2.70 m, Álvaro Obregón, CDMX.</strong> Carga total: 100 × 585 = 58,500 kg. Dividido entre 2,000 kg (italiano estándar a 2.70 m) = <strong>30 puntales</strong>, en malla de 1.80 × 1.80 m. Para seguridad práctica DFAC recomienda <strong>40–45 puntales</strong> (malla 1.50 × 1.50 m).</li>
+        <li><strong>Edificio comercial 200 m² × 15 cm, altura 3.00 m, Naucalpan, Edomex.</strong> Carga total: 200 × 765 = 153,000 kg. Dividido entre 2,400 kg (español B40 a 3.00 m) = <strong>64 puntales</strong>. Recomendado: <strong>80 puntales</strong> en malla 1.50 × 1.70 m con reapuntalamiento en nivel inferior.</li>
+        <li><strong>Nave industrial 500 m² × 20 cm, altura 4.00 m, El Marqués, Querétaro.</strong> Carga total: 500 × 945 = 472,500 kg. Dividido entre 2,200 kg (español B50 a 4.00 m) = <strong>215 puntales</strong>. Recomendado: <strong>250–280 puntales</strong> en malla 1.30 × 1.40 m.</li>
+        <li><strong>Losa de transferencia 80 m² × 25 cm, altura 3.50 m, Interlomas, Huixquilucan.</strong> Carga total: 80 × 1,125 = 90,000 kg. Dividido entre 2,600 kg (español B50 a 3.50 m) = <strong>35 puntales</strong>. Recomendado: <strong>45 puntales</strong> con doble puntal en zona de columnas.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Reglas rápidas para campo</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Losa de 10 cm</strong>, residencial: 1 puntal cada <strong>1.20 m²</strong> (malla 1.10 × 1.10 m).</li>
+        <li><strong>Losa de 12 cm</strong>, residencial medio: 1 puntal cada <strong>1.00 m²</strong> (malla 1.00 × 1.00 m).</li>
+        <li><strong>Losa de 15 cm</strong>, comercial: 1 puntal cada <strong>0.80 m²</strong> (malla 0.90 × 0.90 m).</li>
+        <li><strong>Losa de 20+ cm</strong>, industrial: 1 puntal cada <strong>0.60 m²</strong> (malla 0.75 × 0.80 m).</li>
+        <li><strong>Voladizos y bordes:</strong> siempre densifica al doble en los últimos 1.20 m del volado.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Errores comunes al calcular puntales</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li><strong>Usar la carga máxima del catálogo</strong> en vez de la carga admisible a la altura real: puede sobrestimar la capacidad hasta en un 40 %.</li>
+        <li><strong>Olvidar la carga viva de obra</strong>: pensar solo en el peso del concreto deja fuera 150–200 kg/m² de equipo y personal.</li>
+        <li><strong>No considerar el reapuntalamiento</strong>: los niveles inferiores siguen cargando y también cuentan en el cálculo global.</li>
+        <li><strong>Distribución irregular</strong>: una malla no uniforme concentra cargas y puede inducir el pandeo de puntales aislados.</li>
+        <li><strong>Suelo de apoyo blando</strong>: sin durmientes de madera o plato base firme, el puntal pierde eficacia estructural.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cuántos puntales necesito para una losa de 100 m² de 10 cm?</p><p>Entre <strong>30 y 45 puntales italianos estándar</strong> a altura de 2.70 m. El rango superior deja holgura para carga viva variable y densificación en voladizos.</p></div>
+        <div><p class="font-bold">¿Puedo usar la mitad si la losa es prefabricada?</p><p>No. Los sistemas prefabricados reducen volumen de concreto fresco pero el peso propio y la carga viva siguen presentes; el apuntalamiento se reduce solo <strong>10–20 %</strong>, no al 50 %.</p></div>
+        <div><p class="font-bold">¿Cuánto tiempo se dejan los puntales después del colado?</p><p>La NTC-Concreto CDMX indica <strong>mínimo 14 días</strong> para losas residenciales y <strong>21 días</strong> para estructuras con cargas mayores, o hasta que el concreto alcance el 85 % de la resistencia de diseño (f'c).</p></div>
+        <div><p class="font-bold">¿Qué pasa si pongo menos puntales de los calculados?</p><p>Riesgo real de <strong>flecha excesiva</strong> en la losa (ondulación visible), fisuras, o en caso crítico colapso parcial. En CDMX la Dirección de Obras de la alcaldía puede clausurar la obra si detecta apuntalamiento insuficiente en inspección.</p></div>
+        <div><p class="font-bold">¿DFAC calcula puntales gratis por WhatsApp?</p><p>Sí. Envíanos planos, dimensiones de losa, altura de entrepiso y uso previsto y te mandamos cantidad y modelo recomendado sin costo, con cotización de renta o venta.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC para tu cálculo y entrega</h2>
+      <p class="mb-4">
+        Entregamos el equipo calculado en 24 horas hábiles en las 16 alcaldías de la Ciudad de México (Benito Juárez, Coyoacán, Tlalpan, Álvaro Obregón, Iztapalapa, Gustavo A. Madero, entre otras) y en los municipios conurbados del Estado de México: Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco. En Querétaro y el Bajío (Querétaro capital, El Marqués, Corregidora, San Juan del Río, Celaya, Irapuato y León) la entrega se concreta en 48 horas hábiles desde nuestro almacén en Querétaro.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Necesitas apoyo con el cálculo de tu obra?</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años asesorando obras en CDMX, Estado de México y Querétaro. Envíanos planos o medidas y te hacemos el cálculo exacto sin costo.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Pedir cálculo gratis por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

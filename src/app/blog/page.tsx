@@ -4,9 +4,9 @@ import Link from 'next/link';
 import { blogPosts } from '@/lib/blog-data';
 
 export const metadata: Metadata = {
-  title: 'Blog | DFAC Accesorios para Cimbra',
+  title: 'Blog',
   description:
-    'Artículos sobre puntales, cimbra y construcción en la Ciudad de México. Guías técnicas, consejos de seguridad y novedades del sector.',
+    'Guías técnicas y consejos sobre puntales, cimbra y construcción en CDMX. Novedades del sector, seguridad en obra y aprendizajes.',
 };
 
 export default function BlogPage() {

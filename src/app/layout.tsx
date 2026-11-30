@@ -5,12 +5,12 @@ import { cn } from '@/lib/utils';
 import Script from 'next/script';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://puntales.com.mx'),
+  metadataBase: new URL('https://www.puntales.com.mx'),
   title: {
-    default: 'Puntales Metálicos para Construcción en CDMX | DFAC',
+    default: 'Puntales Metálicos CDMX | Venta y Renta – DFAC',
     template: '%s | DFAC Puntales',
   },
-  description: 'Venta y renta de puntales metálicos certificados para construcción en CDMX y Zona Metropolitana. 4 modelos: ligeros, reforzados y extra fuertes. Entrega en 24 horas.',
+  description: 'Puntales metálicos certificados UNE-EN 1065 en CDMX: venta y renta. 4 modelos (ligeros, reforzados, extra fuertes). Entrega en obra en 24h.',
   keywords: ['puntales', 'puntales metalicos', 'puntales para construccion', 'renta de puntales', 'cimbra', 'CDMX', 'DFAC'],
   verification: {
     google: 'hFKKVqkD3MYzeJKgCa8TCDdQj8JO1NN1RZJcY8TzDqA',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_MX',
     siteName: 'DFAC Puntales',
-    description: 'Puntales metálicos certificados para construcción en CDMX. Venta y renta con entrega en 24 horas.',
+    description: 'Puntales metálicos certificados en CDMX: venta y renta. Entrega en obra en 24h.',
   },
 };
 

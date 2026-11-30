@@ -13,12 +13,10 @@ Publicada el 2026-11-23 en https://puntales.com.mx/blog/cuantos-puntales-por-m2-
 
 ---
 
-## 📅 Nota 5 — Lunes 2026-11-30
+## ✅ Nota 5 — Lunes 2026-11-30 — Publicada
 
-Título: **Puntal telescópico para losa: alturas, cargas y recomendaciones por tipo de obra**
 Slug: `puntal-telescopico-para-losa-alturas-cargas`
-Imagen: `/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.02 PM.jpeg`
-Enfoque: guía producto. TL;DR + tabla de alturas 1.80–5.00 m vs. carga admisible real. FAQ sobre ajuste fino, mantenimiento, pandeo. Mencionar CDMX, Edomex, Querétaro.
+Publicada el 2026-11-30 en https://puntales.com.mx/blog/puntal-telescopico-para-losa-alturas-cargas
 
 ---
 

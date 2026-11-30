@@ -562,6 +562,105 @@ export const blogPosts: BlogPost[] = [
       </div>
     `,
   },
+  {
+    slug: 'puntal-telescopico-para-losa-alturas-cargas',
+    title: 'Puntal telescópico para losa: alturas, cargas y recomendaciones por tipo de obra',
+    description:
+      'Guía 2026 del puntal telescópico para losa: rango de alturas de 1.80 a 5.00 m, carga admisible real por altura, ajuste fino, mantenimiento y qué modelo usar según tu obra en CDMX, Edomex y Querétaro.',
+    date: '2026-11-30',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.02 PM.jpeg',
+    metaTitle:
+      'Puntal telescópico para losa: alturas y cargas 2026 | DFAC Puntales',
+    metaDescription:
+      'Puntal telescópico para losa: alturas de 1.80–5.00 m, carga admisible real por altura, ajuste fino cada 10 cm y mantenimiento. Guía DFAC para obras en CDMX, Edomex y Querétaro.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> El <strong>puntal telescópico para losa</strong> es un soporte vertical de acero ajustable en altura que sostiene la cimbra durante el colado. En DFAC cubrimos de <strong>1.80 a 5.00 m</strong> con carga admisible real de entre <strong>1,500 y 3,500 kg</strong> según modelo y altura de trabajo. La clave está en elegir el puntal por su <strong>carga admisible a la altura real</strong> —no a la máxima del catálogo— y respetar un margen de seguridad del 20 %.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Qué es un puntal telescópico y cómo funciona?</h2>
+      <p class="mb-4">
+        El <strong>puntal telescópico</strong> (también llamado puntal de losa o puntal de acero ajustable) se compone de dos tubos concéntricos: un tubo exterior fijo y un tubo interior que se desliza para ajustar la altura. El ajuste grueso se hace con un <strong>pin de acero de 14 mm</strong> que entra en perforaciones cada 10 cm, y el ajuste fino se logra con una <strong>tuerca de regulación</strong> roscada que permite elevar la carga milímetro a milímetro y nivelar la losa con precisión. Esta combinación es lo que hace al puntal telescópico insustituible en el colado de losas, trabes y entrepisos: un solo elemento se adapta a cualquier altura dentro de su rango.
+    </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Tabla de alturas vs. carga admisible real</h2>
+      <p class="mb-4">La capacidad del puntal <em>disminuye conforme se extiende</em> por el fenómeno de pandeo. Usa estos valores de referencia para seleccionar el modelo correcto según la altura de tu entrepiso:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Altura real de trabajo</th>
+              <th class="p-3 text-left">Italiano ligero</th>
+              <th class="p-3 text-left">Italiano estándar</th>
+              <th class="p-3 text-left">Español B40</th>
+              <th class="p-3 text-left">Español B50 reforzado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">1.80 m</td><td class="p-3">2,000 kg</td><td class="p-3">2,500 kg</td><td class="p-3">3,000 kg</td><td class="p-3">3,500 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.00 m</td><td class="p-3">1,850 kg</td><td class="p-3">2,500 kg</td><td class="p-3">3,000 kg</td><td class="p-3">3,500 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">2.50 m</td><td class="p-3">1,600 kg</td><td class="p-3">2,200 kg</td><td class="p-3">2,800 kg</td><td class="p-3">3,300 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">3.00 m</td><td class="p-3">1,500 kg</td><td class="p-3">1,800 kg</td><td class="p-3">2,400 kg</td><td class="p-3">3,000 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3.50 m</td><td class="p-3">—</td><td class="p-3">1,500 kg</td><td class="p-3">2,000 kg</td><td class="p-3">2,600 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">4.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,700 kg</td><td class="p-3">2,200 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">4.50 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,800 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">5.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,500 kg</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">Valores de referencia conforme a la norma UNE-EN 1065 y catálogos DFAC. Verifica siempre la ficha técnica del lote específico antes del cálculo definitivo.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Recomendaciones por tipo de obra</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Vivienda y remodelación (entrepiso 2.40–3.00 m):</strong> puntal italiano ligero o estándar. Es el más maniobrable para colonias con acceso limitado como Roma, Condesa, Narvarte o Coyoacán centro en CDMX.</li>
+        <li><strong>Edificios de 3 a 5 niveles (entrepiso 3.00–4.00 m):</strong> puntal español B40. Resuelve losas de entrepiso y sótanos de estacionamiento en zonas como Naucalpan, Tlalnepantla o Benito Juárez.</li>
+        <li><strong>Naves industriales y plazas (entrepiso 4.00–5.00 m):</strong> puntal español B50 reforzado. Indispensable en parques industriales de El Marqués, Corregidora y San Juan del Río en Querétaro.</li>
+        <li><strong>Losas de transferencia y puentes:</strong> B50 con doble puntal en zonas de columna y durmientes de reparto de carga en la base.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Ajuste fino: cómo nivelar la losa con precisión</h2>
+      <p class="mb-4">
+        El <strong>ajuste fino</strong> es la ventaja decisiva del puntal telescópico frente a los apoyos de madera. Después de colocar el pin en la perforación más cercana a la altura requerida, se gira la tuerca de regulación para subir el tubo interior hasta tocar la cimbra con la presión justa. En obra se recomienda dejar la tuerca con <strong>al menos 3 a 4 vueltas de recorrido disponible</strong> hacia arriba y hacia abajo, de modo que se pueda compensar el asentamiento del concreto fresco y, al descimbrar, bajar la carga de forma gradual y controlada sin golpes que dañen la losa recién fraguada.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Mantenimiento del puntal telescópico</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Limpieza:</strong> retira el concreto adherido al tubo interior y a la rosca después de cada uso; el concreto seco traba el telescopaje y daña la tuerca.</li>
+        <li><strong>Engrase:</strong> aplica grasa ligera a la rosca y al pin cada ciclo de obra para conservar el ajuste fino suave.</li>
+        <li><strong>Revisión del pin:</strong> descarta pines deformados o con desgaste; un pin vencido es la causa número uno de fallas por deslizamiento del tubo interior.</li>
+        <li><strong>Inspección de verticalidad:</strong> un puntal con el tubo torcido pierde capacidad de carga drásticamente y debe retirarse de servicio.</li>
+        <li><strong>Pintura anticorrosiva:</strong> conserva la película electrostática; la corrosión reduce la sección de acero y, con ella, la carga admisible.</li>
+      </ul>
+      <p class="mb-4">
+        Con este mantenimiento básico, un puntal DFAC supera los <strong>8 años de vida útil</strong> conservando su carga admisible nominal.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">El pandeo: por qué nunca uses la carga máxima del catálogo</h2>
+      <p class="mb-4">
+        Un puntal es, estructuralmente, una <strong>columna esbelta sometida a compresión</strong>, y como toda columna esbelta falla por <em>pandeo</em> antes que por aplastamiento del material. La carga crítica de pandeo es inversamente proporcional al cuadrado de la longitud (ley de Euler), por eso un puntal español B50 que a 2.50 m resiste 3,300 kg cae a cerca de <strong>1,500 kg cuando se extiende a 5.00 m</strong>: la misma pieza, menos de la mitad de capacidad. <em>Regla práctica DFAC:</em> toma siempre la carga admisible a la <strong>altura real de trabajo</strong> y deja un <strong>20 % de holgura</strong> respecto a la carga de diseño.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cada cuánto se puede ajustar la altura de un puntal telescópico?</p><p>El ajuste grueso con pin es cada <strong>10 cm</strong>; entre esos escalones, la tuerca de regulación permite ajuste fino continuo de varios centímetros para nivelar la cimbra con exactitud.</p></div>
+        <div><p class="font-bold">¿Por qué mi puntal resiste menos de lo que dice la etiqueta?</p><p>Porque la etiqueta suele indicar la carga a la altura mínima. A mayor extensión, la capacidad baja por pandeo. Consulta siempre la tabla de carga por altura.</p></div>
+        <div><p class="font-bold">¿Cómo doy mantenimiento para que el ajuste fino no se trabe?</p><p>Limpia el concreto adherido tras cada uso y engrasa la rosca y el pin. El concreto seco en la tuerca es la causa más común de que el telescopaje se atore.</p></div>
+        <div><p class="font-bold">¿Qué altura de puntal necesito para una casa habitación?</p><p>Para entrepisos residenciales de 2.70 a 3.00 m (lo habitual en CDMX), el italiano estándar de 2.00–3.50 m es la opción más eficiente y económica.</p></div>
+        <div><p class="font-bold">¿Rentan o venden puntales telescópicos?</p><p>Ambos. DFAC maneja venta y renta con mínimo de 15 días; entregamos en 24 h en CDMX y ZMVM, y en 48 h en Querétaro y el Bajío.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC</h2>
+      <p class="mb-4">
+        Entregamos puntales telescópicos en 24 horas hábiles en las 16 alcaldías de la Ciudad de México (Benito Juárez, Coyoacán, Tlalpan, Álvaro Obregón, Iztapalapa, Gustavo A. Madero, entre otras) y en los municipios conurbados del Estado de México: Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco. En Querétaro y el Bajío (Querétaro capital, El Marqués, Corregidora, San Juan del Río, Celaya, Irapuato y León) la entrega se concreta en 48 horas hábiles desde nuestro almacén en Querétaro.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Necesitas puntales telescópicos para tu losa?</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años asesorando obras en CDMX, Estado de México y Querétaro. Te ayudamos a elegir la altura y el modelo correctos y te cotizamos renta o venta al momento.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Cotizar por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

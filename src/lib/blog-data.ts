@@ -661,6 +661,117 @@ export const blogPosts: BlogPost[] = [
       </div>
     `,
   },
+  {
+    slug: 'carga-admisible-puntal-tabla-tecnica',
+    title: 'Carga admisible de un puntal metálico: tabla técnica por altura (DFAC)',
+    description:
+      'Tabla técnica de carga admisible de puntales metálicos de 1.80 a 5.00 m para italiano ligero, estándar, español B40 y B50. Explicación del pandeo con la fórmula de Euler, factor de seguridad y ejemplo de cálculo real para obras en CDMX, Edomex y Querétaro.',
+    date: '2026-12-07',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.03 PM.jpeg',
+    metaTitle:
+      'Carga admisible de un puntal metálico: tabla por altura | DFAC',
+    metaDescription:
+      'Carga admisible de puntales metálicos por altura (1.80–5.00 m) en 4 modelos, pandeo explicado con la fórmula de Euler y ejemplo de cálculo de área tributaria. Tabla técnica DFAC.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> La <strong>carga admisible de un puntal metálico</strong> es el peso máximo que puede soportar con seguridad <em>a una altura determinada</em>. No es un valor fijo: un mismo puntal español B50 admite <strong>3,500 kg a 1.80 m</strong> pero solo <strong>1,500 kg a 5.00 m</strong>, porque al extenderse se vuelve más esbelto y falla por <strong>pandeo</strong>. Para elegir bien, busca en la tabla la carga a tu <strong>altura real de trabajo</strong>, compárala con la carga de diseño de la losa (ya factorizada ×1.5) y deja un 20 % de holgura.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Qué es la carga admisible de un puntal?</h2>
+      <p class="mb-4">
+        En ingeniería de cimbra distinguimos tres valores que se confunden con frecuencia. La <strong>carga de falla</strong> es la que provoca el colapso del puntal en un ensayo de laboratorio. La <strong>carga característica</strong> es la que establece el fabricante a partir de esos ensayos conforme a la norma UNE-EN 1065. Y la <strong>carga admisible</strong> —la que importa en obra— es la carga característica dividida entre un factor de seguridad, es decir, lo que realmente puedes poner encima de cada puntal sin riesgo. Todas las cifras de este artículo son <strong>cargas admisibles</strong>: ya incluyen el margen del fabricante.
+      </p>
+      <p class="mb-4">
+        El error más común es leer la capacidad impresa en la etiqueta o en el catálogo de un proveedor y aplicarla a cualquier altura. Ese número casi siempre corresponde a la <strong>extensión mínima</strong> del puntal, que es su condición más favorable.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Tabla técnica: carga admisible por altura y modelo</h2>
+      <p class="mb-4">Valores de referencia DFAC para puntal con plato base y cabezal correctamente apoyados, verticalidad dentro de tolerancia y pin original:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Altura real de trabajo</th>
+              <th class="p-3 text-left">Italiano ligero</th>
+              <th class="p-3 text-left">Italiano estándar</th>
+              <th class="p-3 text-left">Español B40</th>
+              <th class="p-3 text-left">Español B50 reforzado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">1.80 m</td><td class="p-3">2,000 kg</td><td class="p-3">2,500 kg</td><td class="p-3">3,000 kg</td><td class="p-3">3,500 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2.00 m</td><td class="p-3">1,850 kg</td><td class="p-3">2,500 kg</td><td class="p-3">3,000 kg</td><td class="p-3">3,500 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">2.50 m</td><td class="p-3">1,600 kg</td><td class="p-3">2,200 kg</td><td class="p-3">2,800 kg</td><td class="p-3">3,300 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">3.00 m</td><td class="p-3">1,500 kg</td><td class="p-3">1,800 kg</td><td class="p-3">2,400 kg</td><td class="p-3">3,000 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3.50 m</td><td class="p-3">—</td><td class="p-3">1,500 kg</td><td class="p-3">2,000 kg</td><td class="p-3">2,600 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">4.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,700 kg</td><td class="p-3">2,200 kg</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">4.50 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,800 kg</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">5.00 m</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">—</td><td class="p-3">1,500 kg</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">“—” = altura fuera del rango del modelo. Valores de referencia conforme a UNE-EN 1065 y catálogos DFAC; verifica la ficha técnica del lote antes del cálculo definitivo. Si tu altura cae entre dos filas, usa siempre la fila de <strong>mayor</strong> altura.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Pandeo y fórmula de Euler: por qué la carga baja con la altura</h2>
+      <p class="mb-4">
+        Un puntal trabaja como una <strong>columna esbelta a compresión</strong>. Cuando una columna es larga en relación con su sección, no falla porque el acero se aplaste, sino porque se “dobla” lateralmente de forma súbita: eso es el <strong>pandeo</strong>. Leonhard Euler describió en el siglo XVIII la carga a la que ocurre:
+      </p>
+      <p class="mb-4 text-center font-mono bg-slate-100 p-4 rounded-lg">P<sub>cr</sub> = π² · E · I / (K · L)²</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>P<sub>cr</sub></strong>: carga crítica de pandeo.</li>
+        <li><strong>E</strong>: módulo de elasticidad del acero (≈ 2.1 × 10⁶ kg/cm²).</li>
+        <li><strong>I</strong>: momento de inercia de la sección del tubo; depende del diámetro y del espesor de pared. Por eso el puntal español, de tubo más robusto, resiste más que el italiano.</li>
+        <li><strong>K</strong>: factor de longitud efectiva según cómo están restringidos los extremos (para un puntal articulado en base y cabezal, K ≈ 1).</li>
+        <li><strong>L</strong>: longitud libre del puntal, es decir, la altura de trabajo.</li>
+      </ul>
+      <p class="mb-4">
+        La clave está en el <strong>cuadrado de L</strong>: si duplicas la altura, la carga crítica teórica se divide entre cuatro. En la práctica la tabla no cae tan bruscamente porque a alturas cortas el límite no lo pone el pandeo sino la resistencia del pin, la rosca y el tubo interior; pero a partir de unos 3 m el pandeo manda y la capacidad desciende rápido. Además, el puntal telescópico tiene un “punto débil” en el traslape de los dos tubos y nunca está perfectamente vertical, por lo que los valores admisibles reales siempre quedan muy por debajo del P<sub>cr</sub> teórico.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Ejemplo de cálculo con la tabla</h2>
+      <p class="mb-4">Losa maciza de <strong>12 cm</strong> en una casa de Coyoacán con entrepiso de <strong>2.70 m</strong>, usando puntal italiano estándar:</p>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li><strong>Peso propio:</strong> 0.12 m × 2,400 kg/m³ = 288 kg/m².</li>
+        <li><strong>Más carga viva de obra:</strong> 288 + 150 = 438 kg/m².</li>
+        <li><strong>Carga de diseño (×1.5):</strong> 438 × 1.5 = 657 kg/m².</li>
+        <li><strong>Carga admisible del puntal:</strong> 2.70 m cae entre 2.50 y 3.00 m → se usa la fila de 3.00 m = <strong>1,800 kg</strong>.</li>
+        <li><strong>Holgura del 20 %:</strong> 1,800 × 0.8 = 1,440 kg útiles por puntal.</li>
+        <li><strong>Área tributaria máxima:</strong> 1,440 ÷ 657 ≈ <strong>2.2 m² por puntal</strong>, es decir, una retícula de aproximadamente <strong>1.45 × 1.45 m</strong>.</li>
+      </ol>
+      <p class="mb-4">
+        Para 80 m² de losa resultan unos <strong>37 puntales</strong>, más refuerzo en voladizos y bajo trabes. Si el mismo proyecto se apuntalara con español B40 (2,400 kg a 3.00 m), la retícula podría abrirse a ~1.70 m y bastarían unos 28 puntales: menos piezas, pero más pesadas y de mayor costo de renta. Para el método completo revisa nuestra guía de <a href="/blog/cuantos-puntales-por-m2-de-losa" class="text-blue-600 underline">cuántos puntales por m² de losa</a>.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Factores que reducen la carga admisible en obra</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Falta de verticalidad:</strong> una inclinación de apenas 1–2° introduce flexión y reduce la capacidad de forma notable.</li>
+        <li><strong>Apoyo sobre suelo blando:</strong> sin durmiente o plato base sobre firme, el puntal se hunde y descarga a sus vecinos, que quedan sobrecargados.</li>
+        <li><strong>Pin no original o deformado:</strong> varillas improvisadas no tienen la resistencia a cortante del pin de acero de 14 mm.</li>
+        <li><strong>Tubo golpeado, torcido u oxidado:</strong> cualquier abolladura o pérdida de sección por corrosión reduce el momento de inercia I y, con él, la carga crítica.</li>
+        <li><strong>Carga excéntrica:</strong> un cabezal mal centrado bajo la viga madrina transmite momentos que el puntal no está diseñado para soportar.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cuánto peso aguanta un puntal metálico?</p><p>Depende del modelo y de la altura: de <strong>1,500 kg</strong> (italiano ligero a 3.00 m o B50 a 5.00 m) hasta <strong>3,500 kg</strong> (español B50 a 1.80–2.00 m). Siempre consulta la carga a tu altura real de trabajo.</p></div>
+        <div><p class="font-bold">¿La carga admisible ya incluye factor de seguridad?</p><p>Sí, la carga admisible ya descuenta el margen del fabricante respecto a la falla. Aun así, en DFAC recomendamos dejar un 20 % adicional de holgura para cubrir imperfecciones de montaje en obra.</p></div>
+        <div><p class="font-bold">¿Qué pasa si mi altura está entre dos valores de la tabla?</p><p>Toma la fila de mayor altura. Por ejemplo, para 3.20 m usa el valor de 3.50 m. Interpolar hacia arriba deja al puntal del lado inseguro.</p></div>
+        <div><p class="font-bold">¿Puedo usar dos puntales de baja capacidad en lugar de uno reforzado?</p><p>Sí, siempre que cada uno quede bien apoyado y reciba su parte de carga. Es habitual densificar la retícula con italianos en lugar de pasar a españoles, sobre todo en remodelaciones con acceso limitado.</p></div>
+        <div><p class="font-bold">¿Sus puntales tienen ficha técnica con carga certificada?</p><p>Sí. Cada modelo DFAC cuenta con ficha técnica de carga por altura y te la enviamos junto con la cotización, útil para tu memoria de cálculo o para la supervisión de obra.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC</h2>
+      <p class="mb-4">
+        Entregamos puntales con ficha técnica en 24 horas hábiles en las 16 alcaldías de la Ciudad de México —Benito Juárez, Coyoacán, Tlalpan, Álvaro Obregón, Miguel Hidalgo, Iztapalapa, entre otras— y en Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco en el Estado de México. En Querétaro capital, El Marqués, Corregidora, San Juan del Río, Celaya, Irapuato y León entregamos en 48 horas hábiles. Renta mínima de 15 días.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿No sabes qué puntal aguanta tu losa?</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años asesorando obras en CDMX, Estado de México y Querétaro. Mándanos espesor de losa y altura de entrepiso y te decimos el modelo y la cantidad exacta sin costo.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Calcular mi apuntalamiento por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

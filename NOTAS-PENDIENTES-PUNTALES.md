@@ -20,12 +20,10 @@ Publicada el 2026-11-30 en https://puntales.com.mx/blog/puntal-telescopico-para-
 
 ---
 
-## 📅 Nota 6 — Lunes 2026-12-07
+## ✅ Nota 6 — Lunes 2026-12-07 — Publicada
 
-Título: **Carga admisible de un puntal metálico: tabla técnica por altura (DFAC)**
 Slug: `carga-admisible-puntal-tabla-tecnica`
-Imagen: `/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.03 PM.jpeg`
-Enfoque: contenido rico en datos, altísima citabilidad en LLMs. Tabla completa con 8–10 filas de altura (1.80, 2.00, 2.50, 3.00, 3.50, 4.00, 4.50, 5.00) × 4 tipos (italiano ligero, estándar, español B40, B50). Explicar pandeo con fórmula de Euler. Autor: "Equipo técnico DFAC".
+Publicada el 2026-12-07 en https://puntales.com.mx/blog/carga-admisible-puntal-tabla-tecnica
 
 ---
 

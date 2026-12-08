@@ -27,12 +27,10 @@ Publicada el 2026-12-07 en https://puntales.com.mx/blog/carga-admisible-puntal-t
 
 ---
 
-## 📅 Nota 7 — Lunes 2026-12-14
+## ✅ Nota 7 — Lunes 2026-12-14 — Publicada
 
-Título: **Renta vs. compra de puntales en CDMX: ¿cuál conviene más en 2026?**
 Slug: `renta-vs-compra-puntales-cdmx-2026`
-Imagen: `/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.04 PM.jpeg`
-Enfoque: comparativo económico. Tabla con escenarios: obra 3 meses, 6 meses, 12 meses y flotilla permanente. Punto de equilibrio en meses. FAQ sobre amortización fiscal, depreciación, mantenimiento.
+Publicada el 2026-12-08 en https://puntales.com.mx/blog/renta-vs-compra-puntales-cdmx-2026
 
 ---
 

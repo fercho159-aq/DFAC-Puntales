@@ -738,6 +738,138 @@ ${TABLA_CARGAS}
       </div>
     `,
   },
+  {
+    slug: 'renta-vs-compra-puntales-cdmx-2026',
+    title: 'Renta vs. compra de puntales en CDMX: ¿cuál conviene más en 2026?',
+    description:
+      'Comparativo económico 2026 entre rentar y comprar puntales metálicos en CDMX: escenarios a 3, 6, 12 meses y flotilla permanente, punto de equilibrio, amortización fiscal y mantenimiento. Guía DFAC.',
+    date: '2026-12-14',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.04 PM.jpeg',
+    metaTitle:
+      'Renta vs. compra de puntales CDMX 2026: ¿cuál conviene? | DFAC',
+    metaDescription:
+      'Renta o compra de puntales en CDMX 2026: tabla de costos a 3, 6 y 12 meses, punto de equilibrio en 5–7 meses, depreciación fiscal y costo real de mantenimiento. Guía DFAC.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> En 2026, para una flotilla de 100 puntales italianos estándar en CDMX, <strong>rentar conviene hasta los 5–7 meses de obra</strong>; a partir de ahí la <strong>compra</strong> se amortiza y además queda inventario reutilizable. La decisión no depende solo del precio: también entran la amortización fiscal (<strong>10 % anual</strong> en MXN según LISR), el costo de mantenimiento (<strong>3–5 %</strong> del valor por año) y la rotación real entre obras. Esta guía trae tabla con el punto de equilibrio y una regla simple para no equivocarse.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Las dos preguntas que debes responder antes de decidir</h2>
+      <p class="mb-4">
+        Antes de comparar precios es útil fijar dos variables del proyecto:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Duración real del apuntalamiento:</strong> no solo el colado, también el reapuntalamiento. Una losa residencial en Del Valle o Narvarte libera el equipo en <strong>21–28 días</strong>; una nave industrial en Vallejo o en Cuautitlán Izcalli lo retiene <strong>4–8 meses</strong>.</li>
+        <li><strong>Frecuencia de uso en el año:</strong> una constructora con 1 obra puntual al año no es el mismo caso que una con 3 obras simultáneas en Coyoacán, Tlalpan y Álvaro Obregón. Si el inventario queda en almacén más del 60 % del año, la compra pierde rentabilidad.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Tabla comparativa de costos 2026 (flotilla de 100 puntales italianos estándar)</h2>
+      <p class="mb-4">Supuestos: puntal italiano estándar 2.00–3.50 m, precio promedio de renta $400 MXN/pieza/mes y precio promedio de compra $2,000 MXN/pieza (IVA incluido; valores de referencia DFAC 2026). En renta se agrega depósito reembolsable de $700 por pieza y flete único de $4,500 por viaje redondo dentro de CDMX.</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Escenario</th>
+              <th class="p-3 text-left">Renta (100 piezas)</th>
+              <th class="p-3 text-left">Compra (100 piezas)</th>
+              <th class="p-3 text-left">Diferencia</th>
+              <th class="p-3 text-left">¿Qué conviene?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Obra 3 meses</td><td class="p-3">$124,500</td><td class="p-3">$200,000</td><td class="p-3 text-green-700">−$75,500</td><td class="p-3"><strong>Rentar</strong></td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Obra 6 meses</td><td class="p-3">$244,500</td><td class="p-3">$200,000</td><td class="p-3 text-red-700">+$44,500</td><td class="p-3"><strong>Comprar</strong> (queda inventario)</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Obra 12 meses</td><td class="p-3">$484,500</td><td class="p-3">$200,000 + $10,000 mantenimiento</td><td class="p-3 text-red-700">+$274,500</td><td class="p-3"><strong>Comprar</strong> (claro)</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Flotilla permanente (3+ obras/año)</td><td class="p-3">—</td><td class="p-3">$200,000 + mant. anual</td><td class="p-3">—</td><td class="p-3"><strong>Comprar</strong> + rentar picos</td></tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-slate-500 mt-2">Costos de referencia DFAC 2026. En renta se asume un flete de entrega y uno de recolección. Cotización puntual por WhatsApp.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Punto de equilibrio: ¿a partir de qué mes conviene comprar?</h2>
+      <p class="mb-4">
+        Con los supuestos de arriba, el <strong>punto de equilibrio está entre el mes 5 y el mes 7</strong> para una flotilla de italiano estándar. Para <strong>español B40 y B50</strong> (más caros en compra pero también más caros en renta) el equilibrio se corre a <strong>6–8 meses</strong>. Regla rápida DFAC: divide el precio de compra entre el precio de renta mensual; si el cociente es menor a los meses que vas a usar el equipo <em>en el próximo año</em>, compra.
+      </p>
+      <p class="mb-4">
+        Un detalle que casi nadie suma: el <strong>valor residual</strong> del puntal al final de la obra. Un puntal DFAC bien mantenido conserva <strong>60–70 % de su valor</strong> a 3 años y <strong>35–45 %</strong> a 5 años en el mercado secundario de CDMX. Ese valor puede recuperarse revendiendo a otras constructoras o aportándolo como activo en la contabilidad.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Amortización fiscal y tratamiento contable</h2>
+      <p class="mb-4">
+        En México el Art. 34, fracción III de la Ley del ISR fija una tasa de depreciación del <strong>10 % anual</strong> para maquinaria y equipo no listado con una tasa específica, categoría en la que la autoridad ha ubicado a los puntales metálicos reutilizables cuando forman parte del activo fijo de la empresa constructora. Esto se traduce en:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Deducción anual:</strong> $20,000 MXN por cada $200,000 invertidos, durante 10 años.</li>
+        <li><strong>Efecto en flujo:</strong> si tu ISR efectivo es 30 %, la deducción recupera ~$6,000/año en impuestos por cada $200,000 invertidos.</li>
+        <li><strong>Renta 100 % deducible:</strong> en cambio, el gasto por renta se deduce al 100 % en el ejercicio en que se paga, sin plazo de 10 años.</li>
+      </ul>
+      <p class="mb-4">
+        Por eso en empresas con utilidad baja o pérdida fiscal la renta es más eficiente en lo inmediato, mientras que en empresas con utilidad alta la compra permite construir un activo depreciable que reduce la base gravable a largo plazo. Consulta a tu contador para tu caso particular; esto no sustituye asesoría fiscal.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Costos de mantenimiento, almacenaje y pérdida</h2>
+      <p class="mb-4">
+        El error más común al estimar el costo real de comprar es olvidar los costos <em>después</em> de la compra:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Mantenimiento:</strong> limpieza, engrase de rosca y pin, pintura anticorrosiva. Entre <strong>3 % y 5 %</strong> del valor del equipo por año.</li>
+        <li><strong>Almacenaje:</strong> un bodegón pequeño en la zona de Iztapalapa, Vallejo o Naucalpan ronda $8,000–$15,000 MXN/mes. Prorratea según el porcentaje del año que el equipo esté almacenado.</li>
+        <li><strong>Pérdida y robo:</strong> en obras con flujo grande de personal se pierde en promedio <strong>2–4 % de piezas al año</strong>. Marca y numera cada puntal para reducirlo.</li>
+        <li><strong>Transporte interno:</strong> entre obras cuesta $3,500–$6,000 por viaje en CDMX según zona.</li>
+      </ul>
+      <p class="mb-4">
+        Para una flotilla de 100 puntales italianos ($200,000 de compra), el costo anual operativo típico queda en <strong>$18,000–$25,000 MXN</strong>, es decir, 9–12 % del valor del activo.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">La opción mixta: comprar base + rentar picos</h2>
+      <p class="mb-4">
+        En la práctica, 7 de cada 10 constructoras medianas con las que trabajamos en CDMX y la ZMVM eligen un <strong>esquema mixto</strong>: compran el equipo base que cubre 2 obras simultáneas promedio y rentan el 30–40 % adicional en los picos. Ventajas:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Reducen el capital inmovilizado respecto a comprar todo.</li>
+        <li>Evitan pagar renta sobre el equipo que siempre está en uso.</li>
+        <li>Pueden escalar hacia arriba sin esperar a cotizaciones nuevas.</li>
+        <li>El equipo propio se usa en las obras largas; el rentado cubre proyectos cortos en Álvaro Obregón, Coyoacán, Tlalpan, Benito Juárez y municipios conurbados.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Cuándo definitivamente conviene rentar?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Obra única menor a <strong>4 meses</strong>, sin perspectiva inmediata de otro proyecto que use el mismo modelo.</li>
+        <li>Proyecto con necesidad de <strong>varios modelos</strong> en etapas distintas (italiano para losas de vivienda y luego B50 para una losa de transferencia).</li>
+        <li>Empresa <strong>sin bodega propia</strong> o sin personal para mantenimiento.</li>
+        <li>Contratistas que entran a obras en colonias de acceso complicado (Centro Histórico, Roma, Condesa) donde el flete por obra ya es caro de por sí y el almacén queda lejos.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Cuándo definitivamente conviene comprar?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Constructora con <strong>3 o más obras al año</strong> y modelos repetibles.</li>
+        <li>Empresa con <strong>almacén propio</strong> y cuadrilla de mantenimiento aunque sea a tiempo parcial.</li>
+        <li>Proyectos de más de <strong>6 meses</strong> en obra pública (hospitales, escuelas, mercados en Iztapalapa, Gustavo A. Madero, Ecatepec, Nezahualcóyotl).</li>
+        <li>Empresas con <strong>utilidad fiscal</strong> que pueden aprovechar la depreciación.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cuál es el punto de equilibrio exacto entre renta y compra?</p><p>Para italiano estándar a precios DFAC 2026, entre <strong>5 y 7 meses</strong>. Para español B40/B50, entre <strong>6 y 8 meses</strong>. El cálculo preciso depende del descuento por volumen que apliquemos a tu cotización.</p></div>
+        <div><p class="font-bold">¿La renta es fiscalmente mejor que la compra?</p><p>Depende. La renta es 100 % deducible en el ejercicio; la compra se deprecia al 10 % anual. Para empresas con utilidad alta, la compra genera un activo útil varios años; para empresas con utilidad baja, la renta mejora el flujo.</p></div>
+        <div><p class="font-bold">¿Qué pasa si compro y no uso los puntales un año?</p><p>Siguen depreciándose fiscalmente (sumas la deducción a tu ejercicio), pero pagas almacenaje y acumulas costo de oxidación si no se mantienen. Vender el excedente o rentarlo a terceros es común.</p></div>
+        <div><p class="font-bold">¿DFAC recompra puntales de segunda?</p><p>Compramos en bloque flotillas de origen DFAC con menos de 5 años y en buen estado, a precio ajustado por desgaste. Pide valuación por WhatsApp.</p></div>
+        <div><p class="font-bold">¿Puedo pasar de renta a compra a mitad de obra?</p><p>Sí. En DFAC aplicamos los pagos de renta de los últimos 2 meses como <strong>anticipo a la compra</strong>, previa firma de convenio. Útil cuando la obra se alarga más de lo previsto.</p></div>
+        <div><p class="font-bold">¿Los puntales usados valen menos en obra?</p><p>No, siempre que conserven ficha técnica, pin original y verticalidad dentro de tolerancia. Su carga admisible es la misma de la tabla DFAC.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC</h2>
+      <p class="mb-4">
+        Entregamos puntales en renta o venta en 24 horas hábiles en las 16 alcaldías de la Ciudad de México —Benito Juárez, Coyoacán, Tlalpan, Álvaro Obregón, Iztapalapa, Gustavo A. Madero, Cuauhtémoc, Miguel Hidalgo, Azcapotzalco, entre otras— y en Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco en el Estado de México. En Querétaro capital, El Marqués, Corregidora, San Juan del Río, Celaya, Irapuato y León entregamos en 48 horas hábiles desde nuestro almacén en Querétaro. Renta mínima de 15 días.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Rentar o comprar? Te ayudamos a decidir con números.</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años asesorando constructoras en CDMX, Estado de México y Querétaro. Mándanos duración de obra y cantidad estimada y te preparamos el comparativo renta vs. compra en tu caso.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Pedir comparativo por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

@@ -105,3 +105,4 @@ Enfoque: clarificador terminológico. Muchos confunden los 3 términos. Tabla co
 - **Norma de referencia:** UNE-EN 1065 + NTC-CDMX Concreto + NOM-031-STPS-2011.
 - **Años de experiencia:** más de 15.
 - **Mínimo renta:** 15 días.
+- **Cargas de puntales:** usar SOLO las fichas reales (`src/lib/data.ts` → `loadTable`). En las notas, insertar la tabla con `${TABLA_CARGAS}` (constante en blog-data.ts). Modelos: ligero 1.80–3.00 m, ligero 2.20–4.00 m, B40 reforzado 2.31–4.00 m, B50 extra fuerte 2.80–5.00 m. No usar cifras de 3,500 kg ni "italiano estándar 2.00–3.50 m" (no existen). Corregido el 2026-12-08.

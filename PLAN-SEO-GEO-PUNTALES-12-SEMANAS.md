@@ -91,6 +91,6 @@ https://wa.me/5215549414017?text=Hola,%20me%20interesa%20información%20sobre%20
 
 ## Estado actual
 
-- ✅ Notas 1, 2, 3 publicadas (blog-data.ts)
-- 📄 Notas 4-12 en `NOTAS-PENDIENTES-PUNTALES.md` listas para publicar
-- ⏰ Recordatorio semanal cada **lunes 8:03 AM** (scheduled task)
+- ✅ Notas 1 a 8 publicadas (blog-data.ts) — nota 8 el 2026-12-21
+- 📄 Notas 9-12 pendientes en `NOTAS-PENDIENTES-PUNTALES.md`
+- ⏰ Tarea programada `dfac-puntales-blog-lunes-2`: publica la siguiente nota cada **lunes ~8:10 AM**

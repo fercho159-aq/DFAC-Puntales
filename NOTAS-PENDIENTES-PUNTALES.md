@@ -34,7 +34,7 @@ Publicada el 2026-12-08 en https://puntales.com.mx/blog/renta-vs-compra-puntales
 
 ---
 
-## 📅 Nota 8 — Lunes 2026-12-21
+## ✅ Nota 8 — Lunes 2026-12-21 — Publicada
 
 Título: **Puntales para obra residencial en Álvaro Obregón, Coyoacán y Tlalpan**
 Slug: `puntales-alvaro-obregon-coyoacan-tlalpan`

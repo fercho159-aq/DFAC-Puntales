@@ -870,6 +870,118 @@ ${TABLA_CARGAS}
       </div>
     `,
   },
+  {
+    slug: 'puntales-alvaro-obregon-coyoacan-tlalpan',
+    title: 'Puntales para obra residencial en Álvaro Obregón, Coyoacán y Tlalpan',
+    description:
+      'Guía de apuntalamiento para casas y edificios residenciales en Álvaro Obregón, Coyoacán y Tlalpan: qué puntal usar según altura de entrepiso, retícula por espesor de losa, terreno y logística de entrega por colonia.',
+    date: '2026-12-21',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.05 PM.jpeg',
+    metaTitle:
+      'Puntales en Álvaro Obregón, Coyoacán y Tlalpan | DFAC',
+    metaDescription:
+      'Puntales para obra residencial en Pedregal, San Ángel, Coyoacán y Tlalpan: modelo según altura, retícula por espesor de losa y entrega en 24 h hábiles. Guía DFAC.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> Para casas y edificios residenciales en <strong>Álvaro Obregón, Coyoacán y Tlalpan</strong>, con entrepisos de 2.40 a 2.80 m, el modelo más usado es el <strong>puntal ligero 1.80–3.00 m</strong> (1,259 kg a 2.70 m según ficha DFAC). Para dobles alturas, cubos de escalera y losas de más de 3 m se pasa al <strong>B40 reforzado</strong> o al <strong>B50 extra fuerte</strong>. Entregamos en <strong>24 horas hábiles</strong> en las tres alcaldías, con renta mínima de 15 días.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Por qué el sur de la CDMX tiene necesidades de apuntalamiento propias</h2>
+      <p class="mb-4">
+        Álvaro Obregón, Coyoacán y Tlalpan concentran buena parte de la obra residencial de la Ciudad de México: casas unifamiliares, ampliaciones de segundo y tercer nivel, y edificios de departamentos de 4 a 8 niveles. Aunque los tres comparten el tipo de proyecto, cada zona presenta retos distintos para el apuntalamiento:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Terreno muy variable:</strong> en el Pedregal de San Ángel, Jardines del Pedregal y partes de Tlalpan el suelo es roca volcánica, firme pero irregular; en otras colonias hay rellenos y terreno natural que se reblandece con la lluvia. El apoyo del puntal cambia de una obra a otra.</li>
+        <li><strong>Calles angostas y zonas históricas:</strong> en San Ángel y el centro de Coyoacán hay calles empedradas, estacionamiento restringido y perímetros de monumentos históricos, lo que obliga a planear bien la descarga del equipo.</li>
+        <li><strong>Fraccionamientos con acceso controlado:</strong> en Jardines del Pedregal, Fuentes de Tepepan y varias privadas de Tlalpan la entrada de camiones depende de horarios y del registro con la administración.</li>
+        <li><strong>Arquitectura con dobles alturas:</strong> casas con vestíbulos, salas a doble altura y escaleras abiertas, donde el puntal estándar no alcanza.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Qué puntal usar según la altura del entrepiso?</h2>
+      <p class="mb-4">
+        La regla es elegir el modelo por la <strong>altura real de trabajo</strong> (de piso firme al fondo de la cimbra), no por la altura nominal del cuarto. La capacidad baja conforme el puntal se extiende, así que siempre consulta la fila de tu altura en la tabla de ficha técnica:
+      </p>
+      ${TABLA_CARGAS}
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Caso típico en obra residencial</th>
+              <th class="p-3 text-left">Altura real de trabajo</th>
+              <th class="p-3 text-left">Modelo recomendado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Entrepiso de casa o departamento</td><td class="p-3">2.30–2.80 m</td><td class="p-3">Puntal ligero 1.80–3.00 m</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Planta baja con plafón alto o comercio en PB</td><td class="p-3">3.00–3.50 m</td><td class="p-3">Puntal ligero 2.20–4.00 m o B40 reforzado</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">Losa de estacionamiento o sótano</td><td class="p-3">2.50–3.00 m con losa gruesa</td><td class="p-3">B40 reforzado 2.31–4.00 m</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">Doble altura, vestíbulo o cubo de escalera</td><td class="p-3">4.00–5.00 m</td><td class="p-3">B50 extra fuerte 2.80–5.00 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">¿Cada cuánto se coloca un puntal? Retícula por espesor de losa</h2>
+      <p class="mb-4">
+        Con el método de la <a href="/blog/cuantos-puntales-por-m2-de-losa" class="text-blue-700 underline">guía de cálculo de puntales por m²</a> (peso propio de 2,400 kg/m³ + 150 kg/m² de carga viva, por un factor de seguridad de 1.5) y las cargas de ficha DFAC, estos son ejemplos típicos para obra residencial:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Losa de 10 cm a 2.70 m con puntal ligero 1.80–3.00 m:</strong> carga de diseño (240 + 150) × 1.5 = 585 kg/m². 1,259 ÷ 585 ≈ <strong>2.1 m² por puntal</strong>, retícula de unos <strong>1.45 × 1.45 m</strong>.</li>
+        <li><strong>Losa de 12 cm a 2.70 m con el mismo puntal:</strong> (288 + 150) × 1.5 = 657 kg/m². 1,259 ÷ 657 ≈ <strong>1.9 m² por puntal</strong>, retícula de unos <strong>1.38 × 1.38 m</strong>.</li>
+        <li><strong>Losa de 12 cm en doble altura a 5.00 m con B50:</strong> el B50 baja a 612 kg a esa altura. 612 ÷ 657 ≈ <strong>0.93 m² por puntal</strong>, retícula de unos <strong>0.95 × 0.95 m</strong>. Por eso las dobles alturas consumen muchos más puntales por metro cuadrado.</li>
+      </ul>
+      <p class="mb-4">
+        Son retículas máximas: bajo trabes, en voladizos y en zonas de descarga de concreto se agregan puntales. El cálculo definitivo lo valida el responsable estructural de la obra.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Recomendaciones por alcaldía y colonia</h2>
+      <h3 class="text-xl font-semibold mt-6 mb-3">Álvaro Obregón: Pedregal, San Ángel, Jardines del Pedregal</h3>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>En suelo de roca volcánica, nivela el apoyo: el plato base debe asentar completo. Sobre roca irregular usa una cama de mortero pobre o un durmiente de madera para que el puntal quede vertical.</li>
+        <li>Las residencias del Pedregal suelen tener dobles alturas y claros grandes: cotiza desde el inicio el B50 para esas zonas, no a mitad de obra.</li>
+        <li>En Jardines del Pedregal registra el camión con la caseta y confirma el horario de acceso antes de programar la entrega.</li>
+      </ul>
+      <h3 class="text-xl font-semibold mt-6 mb-3">Coyoacán: centro, Del Carmen, Santa Catarina</h3>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>En el centro de Coyoacán y Del Carmen las calles son estrechas y empedradas. Pide entrega con unidad pequeña y ten lista la cuadrilla para descargar rápido.</li>
+        <li>En obras dentro del perímetro histórico la remodelación de casonas suele implicar losas nuevas sobre muros existentes: apuntala también los muros viejos mientras fragua la losa.</li>
+        <li>Donde el terreno natural es blando, nunca apoyes el puntal directo sobre tierra: usa durmiente de madera corrido bajo varias piezas.</li>
+      </ul>
+      <h3 class="text-xl font-semibold mt-6 mb-3">Tlalpan: centro, Fuentes de Tepepan, Coapa</h3>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>En la parte alta de Tlalpan hay terrenos con pendiente: el piso de apoyo cambia de nivel, así que un mismo tramo de losa puede requerir puntales de dos modelos distintos.</li>
+        <li>En Fuentes de Tepepan y otros fraccionamientos cerrados aplica lo mismo que en el Pedregal: horario de acceso y registro del transporte.</li>
+        <li>En Coapa y Villa Coapa predominan edificios de departamentos con entrepisos repetidos: el puntal ligero 1.80–3.00 m cubre la mayoría de los niveles y se rota de piso en piso.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Logística de entrega en el sur de la CDMX</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Tiempo:</strong> 24 horas hábiles en Álvaro Obregón, Coyoacán y Tlalpan, igual que en el resto de las 16 alcaldías.</li>
+        <li><strong>Qué tener listo:</strong> dirección exacta con referencias, nombre de quien recibe, horario permitido por el fraccionamiento o la administración y espacio para descargar.</li>
+        <li><strong>Accesorios:</strong> pide juntos platos, horquillas y crucetas; así evitas una segunda entrega en calles donde descargar cuesta trabajo.</li>
+        <li><strong>Renta mínima:</strong> 15 días. Para un entrepiso residencial normalmente cubre colado y fraguado inicial; confirma con tu estructurista el tiempo de descimbrado.</li>
+      </ul>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Qué puntal necesito para una casa en Coyoacán con entrepiso de 2.50 m?</p><p>El puntal ligero 1.80–3.00 m. A 2.50 m su ficha marca 1,468 kg, suficiente para losas residenciales con la retícula adecuada.</p></div>
+        <div><p class="font-bold">¿Entregan puntales en Jardines del Pedregal y Fuentes de Tepepan?</p><p>Sí, en 24 horas hábiles. Solo necesitamos que nos indiques el horario de acceso del fraccionamiento y los datos para registrar el transporte.</p></div>
+        <div><p class="font-bold">¿Puedo apoyar el puntal directamente sobre la roca del Pedregal?</p><p>Solo si el plato base asienta completo y el puntal queda vertical. Si la roca es irregular, nivela con mortero o durmiente de madera antes de colocarlo.</p></div>
+        <div><p class="font-bold">¿Qué hago con una doble altura de 4.80 m?</p><p>Usa el B50 extra fuerte 2.80–5.00 m y una retícula más cerrada: a 5.00 m su carga de ficha es 612 kg, mucho menor que a 3 m.</p></div>
+        <div><p class="font-bold">¿Cuál es la renta mínima?</p><p>15 días. Para obras más largas o con varios colados te armamos un programa de renta por etapas.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC</h2>
+      <p class="mb-4">
+        Además de Álvaro Obregón, Coyoacán y Tlalpan, entregamos en 24 horas hábiles en las 16 alcaldías de la Ciudad de México y en Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco. En Querétaro y el Bajío entregamos en 48 horas hábiles. Si tienes dudas sobre capacidades, revisa la <a href="/blog/carga-admisible-puntal-tabla-tecnica" class="text-blue-700 underline">tabla técnica de carga admisible por altura</a> o el <a href="/#especificaciones" class="text-blue-700 underline">catálogo de modelos</a>.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Tu obra está en el sur de la CDMX?</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años proveyendo puntales metálicos para obras residenciales, comerciales e industriales en CDMX, Estado de México y Querétaro. Mándanos colonia, altura de entrepiso y m² de losa, y te decimos modelo y cantidad.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Cotizar por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

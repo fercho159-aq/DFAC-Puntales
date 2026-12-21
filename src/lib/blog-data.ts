@@ -878,7 +878,7 @@ ${TABLA_CARGAS}
     date: '2026-12-21',
     image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.05 PM.jpeg',
     metaTitle:
-      'Puntales en Álvaro Obregón, Coyoacán y Tlalpan | DFAC',
+      'Puntales en Álvaro Obregón, Coyoacán y Tlalpan',
     metaDescription:
       'Puntales para obra residencial en Pedregal, San Ángel, Coyoacán y Tlalpan: modelo según altura, retícula por espesor de losa y entrega en 24 h hábiles. Guía DFAC.',
     content: `

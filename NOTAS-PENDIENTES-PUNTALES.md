@@ -43,7 +43,7 @@ Enfoque: hyper-local geo SEO. Mencionar colonias específicas de cada alcaldía:
 
 ---
 
-## 📅 Nota 9 — Lunes 2026-12-28
+## ✅ Nota 9 — Lunes 2026-12-28 — Publicada
 
 Título: **7 errores comunes al apuntalar una losa (y cómo evitarlos)**
 Slug: `errores-comunes-apuntalar-losa`

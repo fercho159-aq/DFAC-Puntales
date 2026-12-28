@@ -982,6 +982,138 @@ ${TABLA_CARGAS}
       </div>
     `,
   },
+  {
+    slug: 'errores-comunes-apuntalar-losa',
+    title: '7 errores comunes al apuntalar una losa (y cómo evitarlos)',
+    description:
+      'Los 7 errores más comunes al apuntalar una losa de concreto: suelo blando, altura incorrecta, falta de plato base, mal reapuntalamiento, retiro prematuro, puntales sin ficha y pandeo. Cómo detectarlos y corregirlos antes del colado.',
+    date: '2026-12-28',
+    image: '/images/Galeria/WhatsApp Image 2025-08-27 at 1.27.06 PM.jpeg',
+    metaTitle: '7 errores comunes al apuntalar una losa y cómo evitarlos',
+    metaDescription:
+      'Evita los 7 errores más comunes al apuntalar una losa: suelo blando, altura incorrecta, sin plato base, retiro prematuro y pandeo. Tabla de cargas por altura.',
+    content: `
+      <p class="mb-4 text-lg bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-lg">
+        <strong>En corto:</strong> Los errores más comunes al <strong>apuntalar una losa</strong> son apoyar sobre suelo blando, elegir mal la altura del puntal, omitir el plato base, reapuntalar mal, retirar la cimbra antes de tiempo, usar puntales sin ficha técnica e ignorar el pandeo. Casi todos se evitan con una revisión antes del colado y con la <strong>carga de ficha a la altura real</strong>.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Resumen: errores de apuntalamiento, señales y corrección</h2>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full border border-slate-200 rounded-lg text-sm">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="p-3 text-left">Error</th>
+              <th class="p-3 text-left">Señal en obra</th>
+              <th class="p-3 text-left">Cómo evitarlo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">1. Suelo blando</td><td class="p-3">La base se hunde o el puntal queda flojo</td><td class="p-3">Compactar y repartir con durmientes</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">2. Altura incorrecta</td><td class="p-3">Calzas de block o madera bajo el puntal</td><td class="p-3">Elegir el modelo por altura real de trabajo</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">3. Sin plato base</td><td class="p-3">El tubo apoya directo en el piso</td><td class="p-3">Plato completo, plano y centrado</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">4. Mal reapuntalamiento</td><td class="p-3">Puntales desfasados entre niveles</td><td class="p-3">Alinear ejes y seguir la secuencia del estructurista</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">5. Retiro prematuro</td><td class="p-3">Se descimbra por calendario, sin verificar resistencia</td><td class="p-3">Retirar con autorización del responsable estructural</td></tr>
+            <tr class="border-t border-slate-200 bg-slate-50"><td class="p-3 font-medium">6. Puntal sin ficha técnica</td><td class="p-3">Nadie sabe cuánto carga a esa altura</td><td class="p-3">Pedir la tabla de carga por altura</td></tr>
+            <tr class="border-t border-slate-200"><td class="p-3 font-medium">7. Ignorar el pandeo</td><td class="p-3">Misma retícula a 2.50 m que a 4.00 m</td><td class="p-3">Recalcular con la carga de esa altura</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 1: apoyar los puntales sobre suelo blando</h2>
+      <p class="mb-4">
+        Un puntal concentra en un área muy pequeña la carga de uno o más metros cuadrados de losa. Si debajo hay relleno suelto, tierra húmeda o una zanja recién tapada, la base se hunde. Ese puntal deja de cargar, sus vecinos reciben el peso extra y la cimbra pierde nivel durante el colado.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> compacta el terreno, coloca durmientes de madera corridos bajo varias piezas y mantén el agua fuera de la zona de apoyo. Si llovió después de montar, revisa todas las bases antes de colar.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 2: elegir un puntal de altura incorrecta</h2>
+      <p class="mb-4">
+        Cuando el puntal se queda corto, aparecen las calzas de block, tabique o polines apilados: apoyos inestables que nadie calculó. La altura que importa es la <strong>altura real de trabajo</strong>, del piso de apoyo a la parte inferior de la viga que recibe el cabezal, no la altura libre del plano.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> mide en varios puntos del piso, descuenta vigas y durmientes, y escoge un modelo cuyo rango cubra esa medida. Nuestra guía del <a href="/blog/puntal-telescopico-para-losa-alturas-cargas" class="text-blue-700 underline">puntal telescópico para losa</a> explica los rangos de cada uno.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 3: colocar el puntal sin plato base</h2>
+      <p class="mb-4">
+        El plato base reparte la carga y ayuda a mantener el tubo a plomo. Sin él, o con uno doblado, el puntal apoya en un borde y trabaja con carga excéntrica, una condición distinta a la de la ficha, que supone carga centrada y puntal vertical.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> aparta las piezas con plato faltante o deformado, asienta toda la superficie y verifica la verticalidad con nivel en dos caras. El plato no sustituye al durmiente: en terreno natural se usan ambos.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 4: reapuntalar mal los niveles inferiores</h2>
+      <p class="mb-4">
+        En un edificio, la losa recién colada descansa sobre puntales que a su vez se apoyan en la losa de abajo. Si esa losa aún es joven y se queda sin apoyo, recibe una carga para la que todavía no está lista. También es un error colocar los puntales de un nivel desfasados respecto a los del inferior, porque la carga cae a medio claro.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> define con el estructurista cuántos niveles permanecen apuntalados y en qué orden se liberan, alinea los puntales verticalmente y considera esas piezas desde el pedido.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 5: retirar la cimbra y los puntales antes de tiempo</h2>
+      <p class="mb-4">
+        Que el concreto se vea duro no significa que ya tenga la resistencia necesaria. El avance depende de la mezcla, la temperatura, el curado, el claro y las cargas que haya encima. Un retiro prematuro puede dejar fisuras, flechas permanentes o, en el peor caso, provocar un colapso.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> no uses un número fijo de días como único criterio. El responsable estructural autoriza el descimbrado con base en la resistencia alcanzada y en las NTC de Concreto de la CDMX. Afloja de forma gradual y evita almacenar material sobre la losa joven.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 6: usar puntales sin certificar o sin ficha técnica</h2>
+      <p class="mb-4">
+        Dos puntales que se ven iguales pueden tener distinto diámetro, espesor de tubo y capacidad. Sin ficha, el cálculo se vuelve una suposición. Lo mismo ocurre con piezas soldadas en obra, tubos abollados o varillas usadas en lugar del pin original.
+      </p>
+      <p class="mb-4">
+        <strong>Cómo evitarlo:</strong> pide la tabla de carga por altura conforme a UNE-EN 1065, revisa cada pieza al recibirla y no mezcles modelos sin identificarlos. En la guía de <a href="/blog/seguridad-en-obras-cdmx-puntales-certificados" class="text-blue-700 underline">puntales certificados y seguridad en obra</a> hay más detalle.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Error 7: ignorar el pandeo del puntal a alturas grandes</h2>
+      <p class="mb-4">
+        Mientras más se extiende un puntal, más esbelto es y menos carga admite. Por eso no sirve preguntar solo “¿cuánto aguanta?”, sino “¿cuánto aguanta a mi altura?”. Estas son las cargas de ficha DFAC:
+      </p>
+${TABLA_CARGAS}
+      <p class="mb-4">
+        <strong>Ejemplo:</strong> una losa de 12 cm tiene una carga de diseño de (0.12 × 2,400 + 150) × 1.5 = <strong>657 kg/m²</strong>. Con el puntal ligero 2.20–4.00 m, el área máxima por pieza cambia así:
+      </p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>A 2.30 m:</strong> 2,313 ÷ 657 ≈ 3.5 m² por puntal.</li>
+        <li><strong>A 3.00 m:</strong> 1,359 ÷ 657 ≈ 2.1 m² por puntal.</li>
+        <li><strong>A 4.00 m:</strong> 765 ÷ 657 ≈ 1.2 m² por puntal.</li>
+      </ul>
+      <p class="mb-4">
+        Es el mismo puntal y la misma losa, pero a 4.00 m hacen falta cerca de tres veces más piezas que a 2.30 m. Son máximos teóricos: la separación también depende de las vigas y el triplay de la cimbra, y la valida el responsable estructural. Consulta el método completo en <a href="/blog/cuantos-puntales-por-m2-de-losa" class="text-blue-700 underline">cuántos puntales por m² de losa</a>.
+      </p>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Revisión rápida del apuntalamiento antes de colar</h2>
+      <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li>Bases sobre firme o durmiente, sin huecos ni agua.</li>
+        <li>Puntales a plomo, con plato y cabezal centrados.</li>
+        <li>Pines originales colocados y tuercas ajustadas.</li>
+        <li>Retícula igual a la calculada, con refuerzo bajo trabes y en voladizos.</li>
+        <li>Niveles inferiores reapuntalados y alineados.</li>
+        <li>Una persona responsable de vigilar la cimbra durante el colado, desde un lugar seguro.</li>
+      </ol>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Preguntas frecuentes</h2>
+      <div class="space-y-4">
+        <div><p class="font-bold">¿Cuál es el error más peligroso al apuntalar una losa?</p><p>No hay uno solo: los más delicados son los que dejan al sistema sin capacidad, como un apoyo que se hunde, un puntal sobrecargado por pandeo o un retiro prematuro. Suelen agravarse cuando coinciden.</p></div>
+        <div><p class="font-bold">¿Puedo poner un puntal sobre blocks para ganar altura?</p><p>No es recomendable. El block puede romperse o desplazarse. Usa un modelo con el rango adecuado: para alturas de hasta 5.00 m está el B50 extra fuerte.</p></div>
+        <div><p class="font-bold">¿Cuándo puedo quitar los puntales de una losa?</p><p>Cuando el responsable estructural confirme que el concreto tiene la resistencia necesaria para el claro y las cargas de tu obra. Los días transcurridos, por sí solos, no bastan.</p></div>
+        <div><p class="font-bold">¿Qué hago si un puntal se afloja durante el colado?</p><p>Detén el vaciado en esa zona, aleja al personal y avisa al responsable de la obra. No entres bajo la losa a corregirlo hasta que se evalúe la estabilidad de la cimbra.</p></div>
+      </div>
+
+      <h2 class="text-2xl font-bold mt-8 mb-4">Cobertura DFAC</h2>
+      <p class="mb-4">
+        Entregamos puntales con ficha técnica en 24 horas hábiles en las 16 alcaldías de la Ciudad de México y en Naucalpan, Tlalnepantla, Ecatepec, Nezahualcóyotl, Cuautitlán Izcalli, Atizapán, Huixquilucan, Tecámac, Chalco, Ixtapaluca y Texcoco. En Querétaro y el Bajío, la entrega es en 48 horas. La renta mínima es de 15 días. Compara los modelos en las <a href="/#especificaciones" class="text-blue-700 underline">especificaciones técnicas</a>.
+      </p>
+
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg mt-8">
+        <p class="font-bold text-lg mb-2">¿Quieres revisar tu apuntalamiento antes de colar?</p>
+        <p class="mb-4">Equipo técnico DFAC — más de 15 años proveyendo puntales metálicos para obras en CDMX, Estado de México y Querétaro. Mándanos espesor de losa, altura real y m², y te orientamos sobre modelo y cantidad.</p>
+        <a href="${WA_CTA}" target="_blank" rel="noopener noreferrer" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-colors">Consultar por WhatsApp</a>
+      </div>
+    `,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
